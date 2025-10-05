@@ -1,0 +1,19 @@
+<!-- header.html -->
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="logo-link">
+      <img src="/images/logo_200.png" alt="Site logo" class="site-logo">
+    </a>
+    <a href="/" class="logo-link">
+      <img src="/images/title-logo.svg" alt="title logo" class="title-logo">
+    </a>
+    <h1 class="site-title">{{ .Site.Title }}</h1>
+    <nav class="site-nav">
+      <ul>
+        {{ range .Site.Menus.main }}
+          <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+  </div>
+</header>

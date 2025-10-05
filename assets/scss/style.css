@@ -1,0 +1,102 @@
+// Color palette
+$bg-color: #fff;
+$main-color: #ff5c5c;
+$accent-color: #ffe600;
+$link-color: #0077cc;
+$title-color: #333;
+
+// Base styles
+body {
+  background-color: $bg-color;
+  color: $title-color;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.site-header {
+  background: $bg-color;
+  padding-bottom: 2rem;
+  padding-top: 1rem;
+  border-bottom: 2px solid $accent-color;
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: left;
+}
+
+.site-logo {
+    height: 100px;
+    width: auto;
+    margin-right: 1rem;
+    vertical-align: middle;
+}
+
+.logo-link {
+    display: inline-block;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.site-title {
+  display: none;
+  vertical-align: middle;
+  color: $main-color;
+  font-family: sans-serif;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.title-logo {
+  display: inline-block;
+  align-items: start;
+  height: 4rem;
+  width: auto;
+}
+
+.site-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.site-nav a {
+    text-decoration: none;
+    color: $link-color;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .site-nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+h1 {
+  color: $main-color;
+}
+
+a {
+  color: $link-color;
+  text-decoration: none;
+}
+
+footer {
+  margin-top: 4rem;
+  font-size: 0.9rem;
+  color: #666;
+}
